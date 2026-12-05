@@ -9,9 +9,9 @@ Otwórz `site/index.html` w przeglądarce albo uruchom prosty serwer statyczny z
 ## Przed publikacją i uruchomieniem sprzedaży
 
 1. W `site/script.js` ustaw `PRICE_PLN` na uzgodnioną cenę w złotych.
-2. W `site/script.js` wklej publiczny adres koszyka w `CHECKOUT_URL` (np. z Naffy lub Easycart). Bez tego strona pozostaje wersją demonstracyjną; przycisk zakupu jest nieaktywny i nie udaje płatności.
+2. Przycisk zakupu prowadzi już do oferty Naffy. W panelu Naffy dodaj odświeżony plik `private-product/Ebook budżet domowy.pdf` i sprawdź automatyczne dostarczenie po płatności.
 3. W stopce `site/index.html` uzupełnij nazwę i dane sprzedawcy, adres kontaktowy oraz opublikowane dokumenty: regulamin, politykę prywatności i informacje o prawach konsumenta.
-4. Skonfiguruj produkt i automatyczne dostarczanie pliku po płatności bezpośrednio w wybranej platformie sprzedażowej. Sprawdź zakup testowy w panelu tej platformy przed publikacją linku.
+4. Przed publikacją wykonaj zakup testowy w Naffy i potwierdź, że klient dostaje właściwy plik.
 
 ## Pliki i bezpieczeństwo
 

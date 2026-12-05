@@ -1,6 +1,5 @@
-// Wklej tutaj publiczny link do koszyka, np. z Naffy lub Easycart.
-// Pozostaw pusty, dopóki płatność i dostarczenie pliku nie są skonfigurowane.
-const CHECKOUT_URL = "";
+// Publiczna oferta poradnika w Naffy.
+const CHECKOUT_URL = "https://www.naffy.io/budzetnaspokojnie/gdzie-znikaja-twoje-pieniadze";
 
 // Wpisz cenę w złotych po jej ustaleniu, np. "49". Pusta wartość pokazuje pole do uzupełnienia.
 const PRICE_PLN = "";
@@ -30,13 +29,16 @@ if (purchaseButton && CHECKOUT_URL.trim()) {
   purchaseButton.target = "_blank";
   purchaseButton.rel = "noopener noreferrer";
   purchaseButton.removeAttribute("aria-disabled");
-  purchaseState.textContent = "Płatność i dostarczenie pliku obsługuje podłączona platforma sprzedażowa.";
+  purchaseState.textContent = "Otworzysz ofertę w Naffy i tam sfinalizujesz zakup.";
 } else if (purchaseButton) {
   purchaseButton.addEventListener("click", (event) => event.preventDefault());
 }
 
 const price = document.querySelector(".price-placeholder");
-if (price && PRICE_PLN.trim()) price.textContent = `${PRICE_PLN.trim()} zł`;
+if (price && PRICE_PLN.trim()) {
+  price.textContent = `${PRICE_PLN.trim()} zł`;
+  price.closest(".offer-price-fact")?.removeAttribute("hidden");
+}
 
 const year = document.querySelector("#year");
 if (year) year.textContent = new Date().getFullYear();

@@ -8,3 +8,5 @@
 @media(max-width:720px){.preview-page.page-toc.reveal.is-visible{transform:translate(-125px,5px) rotate(-8deg)}.preview-page.page-sheet.reveal.is-visible{transform:translate(0,-15px) rotate(3deg)}.preview-page.page-plan.reveal.is-visible{transform:translate(125px,25px) rotate(8deg)}}
 @media(max-width:380px){.preview-page.page-toc.reveal.is-visible{transform:translate(-110px,4px) rotate(-8deg)}.preview-page.page-plan.reveal.is-visible{transform:translate(110px,22px) rotate(8deg)}}
 @media(max-width:720px){.brand{font-size:16px;letter-spacing:-.7px;gap:7px;white-space:nowrap}.brand-mark{width:30px;height:30px;flex-shrink:0}.header-cta{padding:9px 9px;gap:7px;font-size:9px;white-space:nowrap}.menu-toggle{width:32px}}
+
+.offer-price-fact[hidden]{display:none!important}
